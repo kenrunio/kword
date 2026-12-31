@@ -75,6 +75,17 @@ npm run e2e        # drives the built app like a person would, with a stand-in A
 npm run release    # installer, in release (a link to C:\dev\ai_writer_build\release)
 ```
 
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by
+[SignPath Foundation](https://signpath.org). (Applied for; until it is granted the installer is not signed.)
+
+- The installer is built on GitHub from the code in this repository, by the
+  [Build installer](https://github.com/kenrunio/kword/actions/workflows/build.yml) workflow.
+- Committers, reviewers and approvers: [kenrunio](https://github.com/kenrunio), the project's owner.
+- Privacy: this program will not transfer any information to other networked systems unless specifically requested by
+  the user or the person installing or operating it. "What goes over the web", above, lists what it sends when asked.
+
 ## Licence
 
 Kword is open source under the [MIT licence](LICENSE). The software it is built on is listed in
