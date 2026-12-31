@@ -10,10 +10,11 @@ permissions:
 jobs:
   build:
     runs-on: windows-latest
-    env:
-      AIWRITER_BUILD_DIR: ${{ runner.temp }}\kword-build
     steps:
       - uses: actions/checkout@v4
+      - name: Build folder
+        shell: pwsh
+        run: Add-Content $env:GITHUB_ENV "AIWRITER_BUILD_DIR=$env:RUNNER_TEMP\kword-build"
       - uses: actions/setup-node@v4
         with:
           node-version: 22
